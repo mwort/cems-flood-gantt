@@ -108,9 +108,16 @@ let hasUnsavedEdits = false;
 
 function setUnsavedEdits(value) {
   hasUnsavedEdits = value;
-  if (refreshDataButton && refreshDataButton.dataset.ready === "true") {
-    refreshDataButton.disabled = !value;
+  updateRefreshButtonState();
+}
+
+function updateRefreshButtonState() {
+  if (!refreshDataButton || refreshDataButton.dataset.ready !== "true") {
+    return;
   }
+  // Always enabled when a remote URL is configured; the URL data may have
+  // changed independently of any local edits.
+  refreshDataButton.disabled = !getConfiguredDataUrl();
 }
 let taskSidebarCollapsed = false;
 let hasAutoCenteredOnToday = false;
@@ -195,9 +202,7 @@ function initializeApp(raw) {
   currentViewMode = "Month";
   hasAutoCenteredOnToday = false;
   hasUnsavedEdits = false;
-  if (refreshDataButton && refreshDataButton.dataset.ready === "true") {
-    refreshDataButton.disabled = true;
-  }
+  updateRefreshButtonState();
   model.tasks = normalizeTasks(raw);
   model.topoOrder = topologicalSort(model.tasks);
   scheduleInitialDates(model.tasks, model.topoOrder);
@@ -2158,9 +2163,6 @@ function setupRefreshButton() {
       // Wipe the local working copy so the reload uses the freshly fetched URL data.
       try { localStorage.removeItem("ganttDataCache"); } catch (e) { /* ignore */ }
       hasUnsavedEdits = false;
-      if (refreshDataButton && refreshDataButton.dataset.ready === "true") {
-        refreshDataButton.disabled = true;
-      }
 
       const dataUrl = getConfiguredDataUrl();
       if (!dataUrl) {
@@ -2173,13 +2175,13 @@ function setupRefreshButton() {
     } catch (error) {
       showRuntimeNotice(["Could not refresh from the configured URL.", error.message].join("\n"));
     } finally {
-      refreshDataButton.disabled = !hasUnsavedEdits;
       refreshDataButton.textContent = originalLabel;
+      updateRefreshButtonState();
     }
   });
 
   refreshDataButton.dataset.ready = "true";
-  refreshDataButton.disabled = !hasUnsavedEdits;
+  updateRefreshButtonState();
 }
 
 function setupResetLayoutButton() {
@@ -2433,9 +2435,7 @@ function handleDateChange(taskId, newStartMs, newEndMs) {
 function markUnsavedEdits() {
   if (!getConfiguredDataUrl()) return;
   hasUnsavedEdits = true;
-  if (refreshDataButton && refreshDataButton.dataset.ready === "true") {
-    refreshDataButton.disabled = false;
-  }
+  updateRefreshButtonState();
 }
 
 function classifyEdit(oldStart, oldEnd, nextStart, nextEnd) {
