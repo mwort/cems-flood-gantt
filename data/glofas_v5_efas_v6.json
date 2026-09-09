@@ -18,7 +18,7 @@
   },
   {
     "ID": 300,
-    "Title": "arching of AIFS",
+    "Title": "archiving of AIFS",
     "start": "2026-07-30",
     "end": "2026-08-15",
     "group": "GloFAS v5"
@@ -149,126 +149,17 @@
     "milestone": true
   },
   {
-    "ID": 7000,
-    "Title": "AR away (3rd week of July)",
-    "start": "2026-07-13",
-    "end": "2026-07-20",
-    "Description": "1 week away, 3rd week of July.",
-    "Assignee": "Arthur",
-    "group": "Holidays"
+    "ID": 7302,
+    "Title": "Hydrological performance layer",
+    "start": "2026-09-21",
+    "end": "2026-10-08",
+    "group": "GloFAS v5"
   },
   {
-    "ID": 7010,
-    "Title": "MA away (3rd week of July)",
-    "start": "2026-07-13",
-    "end": "2026-07-20",
-    "Description": "1 week away, 3rd week of July.",
-    "Assignee": "Mohamed",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7020,
-    "Title": "CM away (2/07-8/07)",
-    "start": "2026-07-02",
-    "end": "2026-07-09",
-    "Description": "Holiday period 2/07 to 8/07.",
-    "Assignee": "Cinzia",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7030,
-    "Title": "CM away (27/07-15/08)",
-    "start": "2026-07-27",
-    "end": "2026-08-16",
-    "Description": "Holiday period 27/07 to 15/08.",
-    "Assignee": "Cinzia",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7040,
-    "Title": "CP away (07/08-15/08)",
-    "start": "2026-08-07",
-    "end": "2026-08-16",
-    "Description": "Holiday period 07/08 to 15/08.",
-    "Assignee": "Christel",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7050,
-    "Title": "EZ away (21/07-07/08)",
-    "start": "2026-07-21",
-    "end": "2026-08-08",
-    "Description": "Holiday period 21/07 to 07/08.",
-    "Assignee": "Ervin",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7060,
-    "Title": "EZ away (17/08-26/08)",
-    "start": "2026-08-17",
-    "end": "2026-08-27",
-    "Description": "Holiday period 17/08 to 26/08.",
-    "Assignee": "Ervin",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7070,
-    "Title": "MW away (21/07-10/08)",
-    "start": "2026-07-21",
-    "end": "2026-08-11",
-    "Description": "Holiday period 21/07 to 10/08.",
-    "Assignee": "Michel",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7080,
-    "Title": "Peter S away (01/08-20/08)",
-    "start": "2026-08-01",
-    "end": "2026-08-21",
-    "Description": "Holiday period 01/08 to 20/08.",
-    "Assignee": "Peter S",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7090,
-    "Title": "NM away (19/07-14/08)",
-    "start": "2026-07-19",
-    "end": "2026-08-15",
-    "Description": "Holiday period 19/07 to 14/08.",
-    "Assignee": "Nikos",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7100,
-    "Title": "KO away (last week of August)",
-    "start": "2026-08-24",
-    "end": "2026-08-31",
-    "Description": "Tentative: last week of August, nothing booked yet.",
-    "Assignee": "Karen",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7200,
-    "Title": "GM",
-    "start": "2026-07-17",
-    "end": "2026-07-26",
-    "Assignee": "Gwyn",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7300,
-    "Title": "GM",
-    "start": "2026-09-16",
-    "end": "2026-09-23",
-    "Assignee": "Gwyn",
-    "group": "Holidays"
-  },
-  {
-    "ID": 7301,
-    "Title": "Juan away",
-    "start": "2026-07-28",
-    "end": "2026-08-13",
-    "Assignee": "Juan",
+    "ID": 7303,
+    "Title": "Mohamed",
+    "start": "2026-10-05",
+    "end": "2026-10-16",
     "group": "Holidays"
   }
 ]
