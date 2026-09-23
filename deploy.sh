@@ -10,7 +10,7 @@ if [ -n "$1" ]; then
     sitesctl site --space cems-flood --name release-planning content upload -s $1 --yes
     exit 0
 else
-    for f in app.js index.html settings.js style.css; do
+    for f in app.js index.html settings.js style.css data/*.json; do
         sitesctl site --space cems-flood --name release-planning content upload -s $f --yes
     done
 fi
