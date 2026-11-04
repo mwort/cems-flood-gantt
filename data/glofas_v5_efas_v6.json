@@ -2,15 +2,16 @@
   {
     "ID": 100,
     "Title": "Long-term run on EWDS",
-    "start": "2026-06-24",
-    "end": "2026-07-15",
+    "start": "2026-07-07",
+    "end": "2026-07-28",
+    "Assignee": "012883",
     "group": "GloFAS v5"
   },
   {
     "ID": 200,
     "Title": "E-suite pushing to dev",
     "start": "2026-07-28",
-    "end": "2026-09-15",
+    "end": "2026-10-20",
     "Blocked by": [
       100
     ],
@@ -26,8 +27,8 @@
   {
     "ID": 400,
     "Title": "MR reforecasts",
-    "start": "2026-07-29",
-    "end": "2026-09-24",
+    "start": "2026-10-03",
+    "end": "2026-11-28",
     "Blocked by": [
       100
     ],
@@ -46,8 +47,8 @@
   {
     "ID": 600,
     "Title": "SEAS5 seasonal reforecasts",
-    "start": "2026-07-31",
-    "end": "2026-09-26",
+    "start": "2026-10-10",
+    "end": "2026-11-28",
     "Blocked by": [
       100
     ],
@@ -56,24 +57,16 @@
   {
     "ID": 700,
     "Title": "Pre-release of MR",
-    "start": "2026-09-29",
-    "end": "2026-10-06",
+    "start": "2026-11-03",
+    "end": "2026-11-05",
     "group": "GloFAS v5",
     "milestone": true
   },
   {
     "ID": 800,
     "Title": "v5.0 major release of MR",
-    "start": "2026-11-04",
-    "end": "2026-11-11",
-    "group": "GloFAS v5",
-    "milestone": true
-  },
-  {
-    "ID": 900,
-    "Title": "v5.1 minor release of other layers",
-    "start": "2026-12-07",
-    "end": "2026-12-15",
+    "start": "2026-12-01",
+    "end": "2026-12-03",
     "group": "GloFAS v5",
     "milestone": true
   },
@@ -81,7 +74,7 @@
     "ID": 1000,
     "Title": "Long-term run",
     "start": "2026-07-20",
-    "end": "2026-10-12",
+    "end": "2026-10-16",
     "Blocking": [
       1100,
       1200,
@@ -92,29 +85,29 @@
   {
     "ID": 1100,
     "Title": "ERIC calibration and evaluation",
-    "start": "2026-10-13",
-    "end": "2026-11-16",
+    "start": "2026-10-17",
+    "end": "2026-11-20",
     "group": "EFAS v6"
   },
   {
     "ID": 1200,
     "Title": "HPP calibration and evaluation",
-    "start": "2026-10-13",
-    "end": "2026-11-16",
+    "start": "2026-10-17",
+    "end": "2026-11-20",
     "group": "EFAS v6"
   },
   {
     "ID": 1300,
     "Title": "Hydro performance layers",
-    "start": "2026-10-15",
-    "end": "2026-11-15",
+    "start": "2026-10-17",
+    "end": "2026-11-25",
     "group": "EFAS v6"
   },
   {
     "ID": 1400,
     "Title": "Long-term run on EWDS",
-    "start": "2026-10-12",
-    "end": "2026-10-25",
+    "start": "2026-11-29",
+    "end": "2026-12-13",
     "group": "EFAS v6"
   },
   {
@@ -127,8 +120,8 @@
   {
     "ID": 1600,
     "Title": "Pre-release of MR",
-    "start": "2026-11-25",
-    "end": "2026-12-02",
+    "start": "2026-12-21",
+    "end": "2026-12-28",
     "group": "EFAS v6",
     "milestone": true
   },
@@ -141,25 +134,17 @@
     "milestone": true
   },
   {
-    "ID": 1800,
-    "Title": "v6.1 minor release for extended products",
-    "start": "2027-02-03",
-    "end": "2027-02-10",
-    "group": "EFAS v6",
-    "milestone": true
-  },
-  {
     "ID": 7302,
     "Title": "Hydrological performance layer",
-    "start": "2026-09-21",
-    "end": "2026-10-08",
+    "start": "2026-10-07",
+    "end": "2026-10-24",
     "group": "GloFAS v5"
   },
   {
     "ID": 7303,
-    "Title": "Mohamed",
-    "start": "2026-10-05",
-    "end": "2026-10-16",
-    "group": "Holidays"
+    "Title": "Publish ancillary data",
+    "start": "2026-11-06",
+    "end": "2026-11-29",
+    "group": "GloFAS v5"
   }
 ]
