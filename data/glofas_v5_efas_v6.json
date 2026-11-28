@@ -57,24 +57,24 @@
   {
     "ID": 700,
     "Title": "Pre-release of MR",
-    "start": "2026-11-03",
-    "end": "2026-11-05",
+    "start": "2026-11-11",
+    "end": "2026-11-12",
     "group": "GloFAS v5",
     "milestone": true
   },
   {
     "ID": 800,
     "Title": "v5.0 major release of MR",
-    "start": "2026-12-01",
-    "end": "2026-12-03",
+    "start": "2026-12-08",
+    "end": "2026-12-10",
     "group": "GloFAS v5",
     "milestone": true
   },
   {
     "ID": 1000,
     "Title": "Long-term run",
-    "start": "2026-07-20",
-    "end": "2026-10-16",
+    "start": "2026-11-27",
+    "end": "2027-01-04",
     "Blocking": [
       1100,
       1200,
@@ -85,51 +85,51 @@
   {
     "ID": 1100,
     "Title": "ERIC calibration and evaluation",
-    "start": "2026-10-17",
-    "end": "2026-11-20",
+    "start": "2027-01-12",
+    "end": "2027-02-16",
     "group": "EFAS v6"
   },
   {
     "ID": 1200,
     "Title": "HPP calibration and evaluation",
-    "start": "2026-10-17",
-    "end": "2026-11-20",
+    "start": "2027-01-18",
+    "end": "2027-02-22",
     "group": "EFAS v6"
   },
   {
     "ID": 1300,
     "Title": "Hydro performance layers",
-    "start": "2026-10-17",
-    "end": "2026-11-25",
+    "start": "2027-01-20",
+    "end": "2027-03-01",
     "group": "EFAS v6"
   },
   {
     "ID": 1400,
     "Title": "Long-term run on EWDS",
-    "start": "2026-11-29",
-    "end": "2026-12-13",
+    "start": "2027-01-06",
+    "end": "2027-01-21",
     "group": "EFAS v6"
   },
   {
     "ID": 1500,
     "Title": "MR e-suite",
-    "start": "2026-10-12",
-    "end": "2027-01-18",
+    "start": "2027-01-06",
+    "end": "2027-03-26",
     "group": "EFAS v6"
   },
   {
     "ID": 1600,
     "Title": "Pre-release of MR",
-    "start": "2026-12-21",
-    "end": "2026-12-28",
+    "start": "2027-02-21",
+    "end": "2027-03-05",
     "group": "EFAS v6",
     "milestone": true
   },
   {
     "ID": 1700,
     "Title": "v6.0 MR major release",
-    "start": "2027-01-13",
-    "end": "2027-01-20",
+    "start": "2027-03-16",
+    "end": "2027-03-25",
     "group": "EFAS v6",
     "milestone": true
   },
@@ -146,5 +146,26 @@
     "start": "2026-11-06",
     "end": "2026-11-29",
     "group": "GloFAS v5"
+  },
+  {
+    "ID": 7304,
+    "Title": "MR reforecasts",
+    "start": "2027-01-10",
+    "end": "2027-03-22",
+    "group": "EFAS v6"
+  },
+  {
+    "ID": 7305,
+    "Title": "Seasonal reforecasts",
+    "start": "2027-02-12",
+    "end": "2027-03-25",
+    "group": "EFAS v6"
+  },
+  {
+    "ID": 7306,
+    "Title": "Update shapefiles",
+    "start": "2026-12-21",
+    "end": "2027-01-12",
+    "group": "EFAS v6"
   }
 ]
